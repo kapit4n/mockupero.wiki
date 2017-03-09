@@ -1,6 +1,6 @@
 # Project List
-![Project List](https://github.com/kapit4n/mockupero-ui/raw/develop-la/mockups/project-list.jpg)
+![Project View](https://github.com/kapit4n/mockupero-ui/raw/develop/mockups/project list mockupero.png)
 # Project View
-![Project View](https://github.com/kapit4n/mockupero-ui/raw/develop-la/mockups/project-view.jpg)
+![Project List](https://github.com/kapit4n/mockupero-ui/raw/develop/mockups/project view mockupero.png)
 # Project Edit
-![Project Edit](https://github.com/kapit4n/mockupero-ui/raw/develop-la/mockups/project-edit.jpg)
+![Project Edit](https://github.com/kapit4n/mockupero-ui/raw/develop/mockups/project edit mockupero.png)
