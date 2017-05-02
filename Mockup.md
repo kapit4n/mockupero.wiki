@@ -1,11 +1,11 @@
 
 # Mockup New
-![Mockup View](https://github.com/kapit4n/mockupero-ui/raw/develop/mockups/create new mockup mockupero.png)
+![Mockup View](https://github.com/kapit4n/mockupero-ui/raw/develop/mockups/create_new_mockup_mockupero.png)
 # Mockup View
-![Mockup View](https://github.com/kapit4n/mockupero-ui/raw/develop/mockups/mockup view page mockupero.png)
+![Mockup View](https://github.com/kapit4n/mockupero-ui/raw/develop/mockups/mockup_view_page_mockupero.png)
 # Mockup  Edit
-![Mockup Edit](https://github.com/kapit4n/mockupero-ui/raw/develop/mockups/edit mockup info mockupero.png)
+![Mockup Edit](https://github.com/kapit4n/mockupero-ui/raw/develop/mockups/edit_mockup_info_mockupero.png)
 # Mockup  Designer
-![Mockup Edit](https://github.com/kapit4n/mockupero-ui/raw/develop/mockups/mockup designer mockupero.png)
+![Mockup Edit](https://github.com/kapit4n/mockupero-ui/raw/develop/mockups/mockup_designer_mockupero.png)
 # Mockup List
-![Mockup Edit](https://github.com/kapit4n/mockupero-ui/raw/develop/mockups/mockup list mockupero.png)
+![Mockup Edit](https://github.com/kapit4n/mockupero-ui/raw/develop/mockups/mockup_list_mockupero.png)
