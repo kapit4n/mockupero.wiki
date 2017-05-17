@@ -1,7 +1,7 @@
 # Workflow List
 ![List](https://raw.githubusercontent.com/kapit4n/mockupero-ui/develop/mockups/workflow_list_mockupero.png)
 # Workflow view
-![List](https://raw.githubusercontent.com/kapit4n/mockupero-ui/develop/mockups/workflow_new_mockupero.png)
+![List](https://raw.githubusercontent.com/kapit4n/mockupero-ui/develop/mockups/workflow_view_mockupero.png)
 # Workflow new
 ![List](https://raw.githubusercontent.com/kapit4n/mockupero-ui/develop/mockups/workflow_new_mockupero.png)
 # Workflow edit
