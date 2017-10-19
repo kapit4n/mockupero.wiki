@@ -8,4 +8,4 @@
 # Mockup  Designer
 ![Mockup Edit](https://github.com/kapit4n/mockupero-ui/raw/develop/mockups/mockupero_mockup_designer.png)
 # Mockup List
-![Mockup Edit](https://github.com/kapit4n/mockupero-ui/raw/develop/mockups/mockupero_mockup_list.png)
+![Mockup Edit](https://github.com/kapit4n/mockupero-ui/raw/develop/mockups/mockupero_project_view.png)
